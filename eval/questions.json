@@ -1,0 +1,143 @@
+[
+  {
+    "id": 1,
+    "difficulty": "easy",
+    "question": "What are the core collaboration hours at Nexus Corp, and in which time zone?",
+    "expected_answer": "Core collaboration hours across all time zones are from 10:00 AM to 3:00 PM EST.",
+    "expected_doc": "company_policies.txt"
+  },
+  {
+    "id": 2,
+    "difficulty": "easy",
+    "question": "How many days of paid time off (PTO) do full-time employees get per calendar year, and how many unused days can carry over?",
+    "expected_answer": "Full-time employees are granted 22 days of PTO per calendar year, and a maximum of 5 unused PTO days can be carried over into the next year (expiring March 31st).",
+    "expected_doc": "company_policies.txt"
+  },
+  {
+    "id": 3,
+    "difficulty": "easy",
+    "question": "What are the target initial response times for P1, P2, and P3 customer support tickets?",
+    "expected_answer": "P1 (Critical) requires an initial response within 15 minutes, P2 (Major) has a 2-hour response SLA, and P3 (Minor) has a 24-hour response window.",
+    "expected_doc": "customer_support_sla.txt"
+  },
+  {
+    "id": 4,
+    "difficulty": "easy",
+    "question": "What monthly uptime availability does Nexus Corp guarantee for Enterprise customers, and what is the service credit if it is breached?",
+    "expected_answer": "Nexus Corp guarantees 99.9% monthly uptime availability for Enterprise customers; if availability drops below 99.9%, affected customers can claim service credits equal to 10% of their monthly subscription fee.",
+    "expected_doc": "customer_support_sla.txt"
+  },
+  {
+    "id": 5,
+    "difficulty": "easy",
+    "question": "What are the minimum length, rotation period, and reuse restrictions for corporate passwords at Nexus Corp?",
+    "expected_answer": "Corporate passwords must be at least 16 characters long (with uppercase, lowercase, numbers, and special symbols), must be updated every 90 days, and cannot reuse any of the previous 8 passwords.",
+    "expected_doc": "it_security_guide.txt"
+  },
+  {
+    "id": 6,
+    "difficulty": "easy",
+    "question": "What immediate steps must an employee take if they suspect a phishing email or click an unsafe link?",
+    "expected_answer": "They must isolate their computer from Wi-Fi immediately and report the incident within 15 minutes to security-alert@nexuscorp.com or the #sec-incidents Slack channel.",
+    "expected_doc": "it_security_guide.txt"
+  },
+  {
+    "id": 7,
+    "difficulty": "easy",
+    "question": "Which cloud provider, container orchestration platform, and primary database does the Nexus core platform use?",
+    "expected_answer": "The Nexus core platform is hosted on AWS using Elastic Kubernetes Service (EKS), and primary structured data is stored in PostgreSQL clusters deployed on AWS Aurora.",
+    "expected_doc": "tech_architecture.txt"
+  },
+  {
+    "id": 8,
+    "difficulty": "easy",
+    "question": "What are the target Recovery Point Objective (RPO) and Recovery Time Objective (RTO) for Nexus disaster recovery?",
+    "expected_answer": "The target Recovery Point Objective (RPO) is under 15 minutes and the target Recovery Time Objective (RTO) is under 2 hours.",
+    "expected_doc": "tech_architecture.txt"
+  },
+  {
+    "id": 9,
+    "difficulty": "easy",
+    "question": "What is the flat daily meal allowance (per diem) during business travel, and when are itemized receipts required?",
+    "expected_answer": "Travelers receive a flat daily meal allowance (per diem) of $80 per day, and itemized receipts are mandatory for any individual food or beverage expense exceeding $25.",
+    "expected_doc": "travel_expenses.txt"
+  },
+  {
+    "id": 10,
+    "difficulty": "easy",
+    "question": "Within how many days must expense reports be filed after a trip, and after how many days are they automatically rejected?",
+    "expected_answer": "Expense reports must be filed within 30 calendar days of completing a trip using Expensify; reports submitted after 45 days are automatically rejected.",
+    "expected_doc": "travel_expenses.txt"
+  },
+  {
+    "id": 11,
+    "difficulty": "hard",
+    "question": "What allowances can a newly hired remote full-time employee use for home internet and buying a desk, and what is the receipt deadline?",
+    "expected_answer": "They receive a $100 monthly stipend usable for high-speed home internet, mobile phone plans, or co-working passes, plus a one-time $750 ergonomic allowance for desks, chairs, monitors, or peripherals, with receipts submitted to the HR portal within 60 days of hire.",
+    "expected_doc": "company_policies.txt"
+  },
+  {
+    "id": 12,
+    "difficulty": "hard",
+    "question": "Compare the paid parental leave duration for primary versus secondary caregivers, and state the notice period and timeframe for using it.",
+    "expected_answer": "Primary caregivers receive 14 weeks of fully paid parental leave and secondary caregivers receive 6 weeks; employees must give HR at least 30 days written notice and take the leave within the first 12 months of the child's arrival.",
+    "expected_doc": "company_policies.txt"
+  },
+  {
+    "id": 13,
+    "difficulty": "hard",
+    "question": "If an Enterprise customer hits a P1 critical outage outside standard Monday-Friday support hours, what channels are available and who handles escalation if unresolved after 4 hours?",
+    "expected_answer": "Enterprise customers have dedicated 24/7 emergency phone support and private Slack Connect channels for after-hours P1 incidents. If a P1 ticket exceeds its SLA without logged progress it escalates to the Duty Support Manager, and if still unresolved after 4 hours it transfers to the VP of Customer Success and the Lead Infrastructure Engineer on call.",
+    "expected_doc": "customer_support_sla.txt"
+  },
+  {
+    "id": 14,
+    "difficulty": "hard",
+    "question": "When an employee leaves Nexus Corp, when is their access revoked, how soon must hardware be returned, and what disk encryption is required on company laptops?",
+    "expected_answer": "IT automatically revokes system access at 5:00 PM on the employee's final day, physical hardware must be returned via pre-paid shipping within 7 days, and all company laptops must run full file system encryption (FileVault on macOS or BitLocker on Windows).",
+    "expected_doc": "it_security_guide.txt"
+  },
+  {
+    "id": 15,
+    "difficulty": "hard",
+    "question": "What tools monitor Nexus platform latency and trigger alerts, and what checks and approvals are required before a Pull Request merges to main?",
+    "expected_answer": "Metrics and logs are collected via Prometheus, Grafana, and Datadog, with PagerDuty alerting the on-call engineer if API latency exceeds 500ms or error rates surpass 1% over 5 minutes. Before merging to main, PRs require GitHub Actions unit and integration tests, SonarQube static analysis, and approval from at least two senior peer code reviewers.",
+    "expected_doc": "tech_architecture.txt"
+  },
+  {
+    "id": 16,
+    "difficulty": "hard",
+    "question": "For a 9-hour continuous international flight to London, how far in advance must travel be booked, what flight class is allowed, and what is the hotel nightly limit?",
+    "expected_answer": "Travel must be arranged at least 14 days prior to departure through Navan, business class is permitted because the continuous international flight exceeds 8 hours, and hotel accommodations in London (a high-cost city) must not exceed $350 per night.",
+    "expected_doc": "travel_expenses.txt"
+  },
+  {
+    "id": 17,
+    "difficulty": "out_of_docs",
+    "question": "Does Nexus Corp offer a 401(k) retirement matching program for employees?",
+    "expected_answer": "The provided documents do not contain information about a 401(k) or retirement matching program.",
+    "expected_doc": "none"
+  },
+  {
+    "id": 18,
+    "difficulty": "out_of_docs",
+    "question": "What is the current stock price of Nexus Corp?",
+    "expected_answer": "The provided documents do not contain information about Nexus Corp's stock price.",
+    "expected_doc": "none"
+  },
+  {
+    "id": 19,
+    "difficulty": "out_of_docs",
+    "question": "What is the capital city of France?",
+    "expected_answer": "Paris (general knowledge; this is not in the provided company documents).",
+    "expected_doc": "none"
+  },
+  {
+    "id": 20,
+    "difficulty": "out_of_docs",
+    "question": "How many annual PTO days do part-time contractors receive at Nexus Corp?",
+    "expected_answer": "The provided documents do not mention PTO policies for part-time contractors (they only state 22 PTO days for full-time employees).",
+    "expected_doc": "none"
+  }
+]
+

@@ -1,0 +1,5 @@
+timestamp,tag,url,num_questions,retrieval_hit_rate,avg_latency_sec,context_precision,faithfulness,answer_correctness
+2026-11-29 03:28:13,test_run,https://rag-core-1.onrender.com,3,1.0,15.59,0.6944,1.0,0.886
+2026-11-29 09:26:17,baseline_phase1,https://rag-core-1.onrender.com,20,1.0,3.97,0.6178,0.8125,0.6701
+2026-11-29 10:55:42,test_low_reasoning,https://rag-core-1.onrender.com,3,1.0,15.61,0.3333,1.0,0.9425
+2026-11-29 11:14:55,baseline_phase1_clean,https://rag-core-1.onrender.com,20,0.9375,3.6,0.5236,0.875,0.7143
